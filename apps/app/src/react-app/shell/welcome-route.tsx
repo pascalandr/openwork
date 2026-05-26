@@ -185,6 +185,11 @@ export function WelcomeRoute() {
     async (input: {
       openworkHostUrl?: string | null;
       openworkToken?: string | null;
+      openworkClientToken?: string | null;
+      openworkHostToken?: string | null;
+      openworkDenBaseUrl?: string | null;
+      openworkDenOrgId?: string | null;
+      openworkDenWorkerId?: string | null;
       directory?: string | null;
       displayName?: string | null;
     }) => {
@@ -192,32 +197,19 @@ export function WelcomeRoute() {
       if (!baseUrlValue) return false;
       dispatch({ type: "remote:start" });
       try {
-        const remoteType: "openwork" = "openwork";
-        const payload = {
+        const list = await workspaceCreateRemote({
           baseUrl: baseUrlValue,
           openworkHostUrl: baseUrlValue,
           openworkToken: input.openworkToken?.trim() || null,
+          openworkClientToken: input.openworkClientToken?.trim() || null,
+          openworkHostToken: input.openworkHostToken?.trim() || null,
+          openworkDenBaseUrl: input.openworkDenBaseUrl?.trim() || null,
+          openworkDenOrgId: input.openworkDenOrgId?.trim() || null,
+          openworkDenWorkerId: input.openworkDenWorkerId?.trim() || null,
           displayName: input.displayName?.trim() || null,
           directory: input.directory?.trim() || null,
-          remoteType,
-        };
-        let list: WorkspaceList | null = null;
-        try {
-          const { normalizedBaseUrl, resolvedToken, resolvedHostToken } =
-            await resolveOpenworkConnection();
-          if (normalizedBaseUrl && (resolvedToken || resolvedHostToken)) {
-            list = await createOpenworkServerClient({
-              baseUrl: normalizedBaseUrl,
-              token: resolvedToken || undefined,
-              hostToken: resolvedHostToken || undefined,
-            }).createRemoteWorkspace(payload);
-          }
-        } catch {
-          list = null;
-        }
-        if (!list) {
-          throw new Error("OpenWork server is unavailable. Start or reconnect the server before connecting a remote workspace.");
-        }
+          remoteType: "openwork",
+        }) as WorkspaceList;
         const createdId =
           resolveWorkspaceListSelectedId(list) ||
           list.workspaces[list.workspaces.length - 1]?.id ||
