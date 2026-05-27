@@ -1,0 +1,15 @@
+Command: nomadworks_validate
+
+Result: FAIL (pre-existing repository validation debt unrelated to this packaging/install task)
+
+Selected output:
+- D:\openwork\codemap.yml: link path does not exist: Agents_Common.md
+- D:\openwork\codemap.yml: link path does not exist: ./docs/core/agent_orchestration.md
+- D:\openwork\codemap.yml: link path does not exist: ./docs/architecture/TECHNICAL_ARCHITECTURE.md
+- Missing CodeMap: Directory 'apps' contains source but has no codemap.yml.
+- Missing CodeMap: Directory 'apps\desktop' contains source but has no codemap.yml.
+- Missing CodeMap: Directory 'tasks\todo' contains source but has no codemap.yml.
+
+Note:
+- The full validation output reported widespread pre-existing CodeMap coverage gaps across the repository.
+- No task-specific packaging/install failure was reported by the validation tool.

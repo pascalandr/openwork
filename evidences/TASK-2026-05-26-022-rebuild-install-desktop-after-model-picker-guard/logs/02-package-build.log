@@ -1,0 +1,22 @@
+Command: pnpm --filter @openwork/desktop package:electron
+
+Selected output:
+> pnpm run build:electron && pnpm exec electron-builder --config electron-builder.yml
+Electron desktop bridge covers 50 renderer methods.
+{
+  "ok": true,
+  "renderer": "apps/app/dist",
+  "electronMain": "apps/desktop/electron/main.mjs",
+  "electronPreload": "apps/desktop/electron/preload.mjs"
+}
+  • electron-builder  version=25.1.8 os=10.0.26200
+  • loaded configuration  file=D:\openwork\apps\desktop\electron-builder.yml
+  • building        target=nsis file=dist-electron\openwork-win-x64-0.13.12.exe archs=x64 oneClick=true perMachine=false
+  • signing with signtool.exe  path=dist-electron\openwork-win-x64-0.13.12.exe
+  • building block map  blockMapFile=dist-electron\openwork-win-x64-0.13.12.exe.blockmap
+
+Artifact metadata:
+FullName      : D:\openwork\apps\desktop\dist-electron\openwork-win-x64-0.13.12.exe
+Length        : 231424050
+CreationTime  : 23/05/2026 02:53:27
+LastWriteTime : 27/05/2026 23:30:32

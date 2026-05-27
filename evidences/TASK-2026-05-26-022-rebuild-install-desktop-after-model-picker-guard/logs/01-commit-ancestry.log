@@ -1,0 +1,33 @@
+Command: git status --short && git rev-parse --abbrev-ref HEAD && git rev-parse HEAD && git merge-base 963757e5a HEAD && git log --oneline -1 963757e5a
+
+Output:
+ M tasks/current.md
+?? .codenomad/
+?? .nomadworks/
+?? codemap.yml
+?? docs/scrs/
+?? evidences/TASK-2026-05-23-009-provider-credential-stack-restructure-e2e/
+?? evidences/TASK-2026-05-24-002-runbook-verbatim-deployment-test/
+?? evidences/TASK-2026-05-25-001-den-org-member-joined-at-status/
+?? evidences/TASK-2026-05-25-003-align-desktop-version-metadata/
+?? evidences/TASK-2026-05-25-004-desktop-shared-workspaces-empty/
+?? evidences/TASK-2026-05-25-005-make-test-static-worker-connectable/
+?? evidences/TASK-2026-05-25-006-clean-room-den-static-validation/
+?? evidences/TASK-2026-05-25-009-desktop-connect-ready-worker-fails/
+?? evidences/TASK-2026-05-26-001-den-static-e2e-recovery/
+?? evidences/TASK-2026-05-26-005-auto-create-first-static-worker/
+?? evidences/TASK-2026-05-26-007-restore-generic-signup-worker-launch/
+?? evidences/TASK-2026-05-26-010-fix-remote-workspace-dedupe-empty-session-state/
+?? evidences/TASK-2026-05-26-014-fix-managed-provider-sync-to-remote-worker/
+?? evidences/TASK-2026-05-26-017-fix-den-opencode-model-config-translation/
+?? evidences/TASK-2026-05-26-020-fix-selected-model-filtering-for-oauth-providers/
+?? tasks/todo/
+dev-0.13.13-integration
+963757e5a343ef376688efc5f994234f36d1880f
+963757e5a343ef376688efc5f994234f36d1880f
+963757e5a fix: TASK-2026-05-26-020 guard managed model picker
+
+Interpretation:
+- Branch: dev-0.13.13-integration
+- HEAD exactly matches commit 963757e5a343ef376688efc5f994234f36d1880f
+- Commit 963757e5a is contained in HEAD

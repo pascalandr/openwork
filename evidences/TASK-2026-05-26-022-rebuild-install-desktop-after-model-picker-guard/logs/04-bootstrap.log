@@ -1,0 +1,17 @@
+Command: Inspect C:\ProgramData\OpenWork\desktop-bootstrap.json and verify no OpenWork process is running
+
+Bootstrap file metadata:
+FullName      : C:\ProgramData\OpenWork\desktop-bootstrap.json
+Length        : 126
+CreationTime  : 26/05/2026 16:27:16
+LastWriteTime : 26/05/2026 16:27:16
+
+Bootstrap file contents:
+{
+  "apiBaseUrl": "http://192.168.1.51:3005/api/den",
+  "requireSignin": true,
+  "baseUrl": "http://192.168.1.51:3005"
+}
+
+Process check:
+- `Get-Process -Name OpenWork -ErrorAction SilentlyContinue` returned no running process.

@@ -1,0 +1,15 @@
+Command: Start-Process -FilePath D:\openwork\apps\desktop\dist-electron\openwork-win-x64-0.13.12.exe -ArgumentList '/S' -Wait -PassThru
+
+Output:
+FullName      : C:\Users\Admin\AppData\Local\Programs\@openworkdesktop\OpenWork.exe
+Length        : 201246720
+CreationTime  : 27/05/2026 23:30:51
+LastWriteTime : 27/05/2026 23:30:28
+VersionInfo   : File:             C:\Users\Admin\AppData\Local\Programs\@openworkdesktop\OpenWork.exe
+                InternalName:     OpenWork
+                FileVersion:      0.13.12
+                FileDescription:  OpenWork desktop shell
+                Product:          OpenWork
+                ProductVersion:   0.13.12.0
+
+INSTALL_EXIT_CODE=0
