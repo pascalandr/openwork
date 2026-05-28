@@ -11,9 +11,8 @@ RUN apt-get update \
     unzip \
   && npm install -g pnpm@11.4.0 \
   && curl -fsSL https://bun.sh/install | bash \
+  && ln -s /root/.bun/bin/bun /usr/local/bin/bun \
   && rm -rf /var/lib/apt/lists/*
-
-ENV PATH="/root/.bun/bin:${PATH}"
 
 COPY . .
 
