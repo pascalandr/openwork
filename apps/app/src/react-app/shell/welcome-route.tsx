@@ -8,6 +8,7 @@ import {
   resolveWorkspaceListSelectedId,
   workspaceSetRuntimeActive,
   workspaceSetSelected,
+  workspaceCreateRemote,
   type WorkspaceInfo,
   type WorkspaceList,
 } from "../../app/lib/desktop";
