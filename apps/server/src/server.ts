@@ -4803,6 +4803,9 @@ async function requireApproval(
   input: Omit<ApprovalRequest, "id" | "createdAt" | "actor">,
 ): Promise<void> {
   const actor = ctx.actor ?? { type: "remote" };
+  if (actor.type === "host") {
+    return;
+  }
   const result = await ctx.approvals.requestApproval({ ...input, actor });
   if (!result.allowed) {
     throw new ApiError(403, "write_denied", "Write request denied", {
