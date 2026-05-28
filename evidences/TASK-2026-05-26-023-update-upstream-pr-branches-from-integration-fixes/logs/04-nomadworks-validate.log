@@ -1,0 +1,8 @@
+Command: `nomadworks_validate`
+Result: FAIL (pre-existing repository issues)
+
+Key failures observed:
+- `codemap.yml` references missing files such as `Agents_Common.md`, `docs/core/agent_orchestration.md`, and `docs/architecture/TECHNICAL_ARCHITECTURE.md`
+- repository-wide missing CodeMap coverage across many existing source directories
+
+This validation failure pre-dates the branch-update task and was not introduced by the PR branch pushes performed here.

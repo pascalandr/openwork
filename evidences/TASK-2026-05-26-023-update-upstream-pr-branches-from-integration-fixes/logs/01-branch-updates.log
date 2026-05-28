@@ -1,0 +1,32 @@
+Fetched `origin` and `upstream`, then used a clean temp worktree at `C:\Users\Admin\AppData\Local\Temp\opencode\task023-worktree`.
+
+PR #1939 `pr/credential-contract-managed-sync`
+- cherry-pick 49c674e34 acf01192d fe786b640
+- resolved straightforward conflict in `apps/server/src/server.ts`
+- cherry-pick --no-commit 1e4f2c831
+- removed excluded `tasks/**` and `evidences/**` paths before commit
+- commit: `3690f3887` fix: TASK-2026-05-26-021 handle live provider shapes
+- push: `git push origin HEAD:pr/credential-contract-managed-sync`
+
+PR #1940 `pr/den-oauth-provider-flow`
+- mapped commits `c53d24b61` and `08138a7c8` were already patch-equivalent (`git cherry` showed `-`)
+- no commit, no push
+
+PR #1941 `pr/desktop-import-oauth-den-providers`
+- cherry-pick 08138a7c8
+- cherry-pick 2ccedf223 -> empty, skipped
+- cherry-pick 71612dc08 -> empty, skipped
+- cherry-pick 01e846d02
+- cherry-pick 963757e5a
+- resolved straightforward conflict in `apps/app/src/react-app/shell/settings-route.tsx`
+- push: `git push origin HEAD:pr/desktop-import-oauth-den-providers`
+- final tip: `4dbe93fa1`
+
+Optional/static review
+- `#1893` mapped commits patch-equivalent, no update
+- `#1894` contains variant secure-static-attach commit already, no safe replay performed
+- `#1896` mapped commits patch-equivalent, no update
+
+Fresh-branch attempts from `upstream/dev`
+- signup first-worker regression: aborted on conflicts in `ee/apps/den-api/test/provisioner-static.test.ts` and `packaging/docker/ONPREM_DEN_STATIC_RUNBOOK.md`
+- remote workspace/sidebar dedupe: aborted on conflict in `apps/app/src/react-app/domains/settings/pages/cloud-workers-view.tsx`

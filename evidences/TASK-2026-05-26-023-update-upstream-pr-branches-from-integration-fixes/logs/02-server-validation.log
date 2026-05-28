@@ -1,0 +1,9 @@
+Command: `pnpm --filter openwork-server test src/managed-provider-sync.e2e.test.ts`
+Result: PASS
+- 6 tests passed
+- 0 failed
+
+Command: `pnpm --filter openwork-server typecheck`
+Result: PASS
+
+Note: these checks were run in `D:\openwork` because the temp worktree had no `node_modules`.
