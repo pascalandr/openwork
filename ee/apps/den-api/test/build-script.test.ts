@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test"
 import { readFileSync } from "node:fs"
 import path from "node:path"
-import { createPackageManagerSpawnInput, createPnpmSpawnInput } from "../scripts/build.mjs"
+import { createPackageManagerSpawnInput, createPnpmSpawnInput, quoteShellArg } from "../scripts/build.mjs"
 import { BUILD_LATEST_APP_VERSION } from "../src/generated/app-version"
 
 describe("den-api build script", () => {
@@ -13,6 +13,10 @@ describe("den-api build script", () => {
       args: [],
       shell: true,
     })
+  })
+
+  test("doubles embedded quotes for cmd.exe shell parsing", () => {
+    expect(quoteShellArg('hello"world')).toBe('"hello""world"')
   })
 
   test("keeps direct argv spawning on non-Windows platforms", () => {

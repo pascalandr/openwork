@@ -41,7 +41,7 @@ function writeGeneratedVersionFile(latestAppVersion) {
 }
 
 export function quoteShellArg(value) {
-  return `"${String(value).replace(/"/g, '\\"')}"`
+  return `"${String(value).replace(/"/g, '""')}"`
 }
 
 export function createPnpmSpawnInput(command, args, platform = process.platform) {
